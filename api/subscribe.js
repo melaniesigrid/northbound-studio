@@ -68,7 +68,7 @@ module.exports = async function handler(req, res) {
       },
       body: JSON.stringify({
         from: 'Northbound Blog <hello@northboundsoftwarestudio.com>',
-        to: ['hello@northboundsoftwarestudio.com'],
+        to: ['melaniesigrid@protonmail.com'],
         reply_to: email,
         subject: `Blog subscription: ${email}`,
         html: `<h2>New blog subscription</h2>

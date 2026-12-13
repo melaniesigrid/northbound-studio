@@ -51,7 +51,7 @@
         if (btn) { btn.textContent = original; btn.disabled = false; }
         if (note) {
           note.textContent = msg ||
-            'Something went wrong: email hello@northboundsoftwarestudio.com';
+            'Something went wrong: email melaniesigrid@protonmail.com';
         }
       }
     });

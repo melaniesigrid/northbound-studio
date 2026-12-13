@@ -57,7 +57,7 @@ styles.css          base tokens and reset; most styling is inline in index.html
 manifesto/          the manifesto page
 blog.html           blog index; blog-*.html are the six posts
 privacy/ terms/ cookie-policy/
-api/contact.js      Vercel function: contact form → Resend → hello@
+api/contact.js      Vercel function: contact form → Resend → melaniesigrid@protonmail.com
 api/slots.js        Vercel function: open call times from Cal.com (public, no key)
 api/book.js         Vercel function: books the 20-minute call through Cal.com
 mascots/ logo/ social/ linkedin/   assets (mascots are referenced by manifesto)
