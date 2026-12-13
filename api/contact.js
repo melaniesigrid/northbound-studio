@@ -30,7 +30,7 @@ module.exports = async function handler(req, res) {
   if (!rateLimit(`contact:${clientIp(req)}`, { limit: 5 })) {
     return res.status(429).json({
       ok: false,
-      error: 'Too many messages from this address. Email hello@northboundsoftwarestudio.com directly.',
+      error: 'Too many messages from this address. Email melaniesigrid@protonmail.com directly.',
     });
   }
 
@@ -58,7 +58,7 @@ module.exports = async function handler(req, res) {
       },
       body: JSON.stringify({
         from: 'Northbound Contact Form <hello@northboundsoftwarestudio.com>',
-        to: ['hello@northboundsoftwarestudio.com'],
+        to: ['melaniesigrid@protonmail.com'],
         reply_to: email,
         subject: `New inquiry from ${name}`,
         html: `
